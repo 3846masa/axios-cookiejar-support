@@ -61,7 +61,7 @@
     "http-cookie-agent": "^8.0.0"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#38f8bc71dca352f724e5f748c024a22ecdd77327",
+    "@3846masa/configs": "github:3846masa/configs#7ca8433cfb192067fa558472042b17d515262c2b",
     "@release-it/conventional-changelog": "11.0.1",
     "@types/eslint": "9.6.1",
     "@types/node": "22.19.17",
