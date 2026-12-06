@@ -16,8 +16,8 @@ importers:
         version: 8.0.0(tough-cookie@6.1.0)(undici@7.28.0)
     devDependencies:
       '@3846masa/configs':
-        specifier: github:3846masa/configs#33420513af965d8dc7e32043b37f1a1125006d80
-        version: https://codeload.github.com/3846masa/configs/tar.gz/33420513af965d8dc7e32043b37f1a1125006d80(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.16.0(jiti@2.6.1)))(jiti@2.6.1)
+        specifier: github:3846masa/configs#86ba2278455c67ab6f233869508acf36926f33c1
+        version: https://codeload.github.com/3846masa/configs/tar.gz/86ba2278455c67ab6f233869508acf36926f33c1(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.16.0(jiti@2.6.1)))(jiti@2.6.1)
       '@release-it/conventional-changelog':
         specifier: 11.0.1
         version: 11.0.1(conventional-commits-filter@5.0.0)(conventional-commits-parser@6.3.0)(release-it@20.2.1(@types/node@22.19.17))
@@ -54,9 +54,9 @@ importers:
 
 packages:
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/33420513af965d8dc7e32043b37f1a1125006d80':
-    resolution: {gitHosted: true, integrity: sha512-7EtSlG86Crs0I5h79P+rZmnDq75S0afYxw3571wl8AzxrCnH1+P6iduKeKW7LATIZe0LGfMEvudpHRWifZBtmw==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/33420513af965d8dc7e32043b37f1a1125006d80}
-    version: 1.0.955
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/86ba2278455c67ab6f233869508acf36926f33c1':
+    resolution: {gitHosted: true, integrity: sha512-kg4lZv12HJPIpOAG2quMprQb4AjfQ1nOtav8TWpXSpWAkK0CsLXvvAW4BSRb4FFAepawnlER3S9yH+4JPDkCSQ==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/86ba2278455c67ab6f233869508acf36926f33c1}
+    version: 1.0.956
 
   '@aashutoshrathi/word-wrap@1.2.6':
     resolution: {integrity: sha512-1Yjs2SvM8TflER/OD3cOjhWWOZb58A2t7wpE2S9XfBYTiIl+XFhQG2bjy4Pu1I+EAlCNUzRDYDdFwFYUKvXcIA==}
@@ -1655,8 +1655,8 @@ packages:
     resolution: {integrity: sha512-mMiwNKoJZ4HAIRVJxotO6LsNRReA30gQwP9E2/p94tfLv+jygCNpKDjhhSL6OLY6LE371EZm5EAf7RpYuUqlsw==}
     engines: {node: 18 || 20 || >=22}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -2740,7 +2740,7 @@ packages:
 
 snapshots:
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/33420513af965d8dc7e32043b37f1a1125006d80(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.16.0(jiti@2.6.1)))(jiti@2.6.1)':
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/86ba2278455c67ab6f233869508acf36926f33c1(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.16.0(jiti@2.6.1)))(jiti@2.6.1)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.6.1))
       '@tsconfig/strictest': 2.0.9
@@ -2751,7 +2751,7 @@ snapshots:
       eslint-plugin-import-x: 4.18.1(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.16.0(jiti@2.6.1))
       eslint-plugin-sort: 4.0.0(eslint@10.16.0(jiti@2.6.1))(typescript@6.0.3)
       eslint-plugin-unicorn: 64.0.0(eslint@10.16.0(jiti@2.6.1))
-      globals: 17.14.0
+      globals: 17.15.0
       prettier: 3.10.1
       prettier-plugin-packagejson: 3.0.2(prettier@3.10.1)
       prettier-plugin-sort-json: 4.3.0(prettier@3.10.1)
@@ -4192,7 +4192,7 @@ snapshots:
       core-js-compat: 3.49.0
       eslint: 10.16.0(jiti@2.6.1)
       find-up-simple: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
       jsesc: 3.1.0
@@ -4423,7 +4423,7 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globalthis@1.0.4:
     dependencies:
