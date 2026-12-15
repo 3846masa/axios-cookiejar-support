@@ -1,4 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>3846masa/configs//renovate/default#28bf5428724295a93c3a031e614c4af978f11128"]
+  "extends": ["github>3846masa/configs//renovate/default#7d04cb25923910895342f36751d29386812720e8"]
 }
