@@ -1,0 +1,8 @@
+savePrefix: ''
+enablePrePostScripts: true
+shellEmulator: true
+engineStrict: true
+publicHoistPattern:
+  - '*eslint*'
+  - '*prettier*'
+  - '@tsconfig/*'
