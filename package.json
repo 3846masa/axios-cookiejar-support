@@ -58,7 +58,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "http-cookie-agent": "^8.0.0"
+    "http-cookie-agent": "^9.0.0"
   },
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#7d04cb25923910895342f36751d29386812720e8",
