@@ -49,7 +49,7 @@ importers:
 packages:
 
   '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/7d04cb25923910895342f36751d29386812720e8':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/3846masa/configs/tar.gz/7d04cb25923910895342f36751d29386812720e8}
+    resolution: {gitHosted: true, integrity: sha512-Pp61L4qlAJyHZAdGAJjeouqD29cs3CTcP/gY1AAwTYW8+PxpxEyIVeN6ine1CGKZ29dlDB7mbkOz8KSVUIl81A==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/7d04cb25923910895342f36751d29386812720e8}
     version: 1.0.970
 
   '@aashutoshrathi/word-wrap@1.2.6':
