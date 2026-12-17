@@ -1,5 +1,11 @@
 # Changelog
 
+## [7.0.1](https://github.com/3846masa/axios-cookiejar-support/compare/v7.0.0...v7.0.1) (2026-12-17)
+
+### Bug Fixes
+
+* **npm:** update dependency http-cookie-agent to v9 ([#1781](https://github.com/3846masa/axios-cookiejar-support/issues/1781)) ([27f007e](https://github.com/3846masa/axios-cookiejar-support/commit/27f007ef192ab03e9333be667631d4a1f66ef818))
+
 ## [7.0.0](https://github.com/3846masa/axios-cookiejar-support/compare/v6.0.5...v7.0.0) (2026-05-06)
 
 ### ⚠ BREAKING CHANGES
