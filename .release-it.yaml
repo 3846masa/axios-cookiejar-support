@@ -12,4 +12,3 @@ plugins:
     infile: CHANGELOG.md
     preset:
       name: conventionalcommits
-      bumpStrict: true
