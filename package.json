@@ -62,13 +62,12 @@
   },
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#7d04cb25923910895342f36751d29386812720e8",
-    "@release-it/conventional-changelog": "11.0.1",
+    "@release-it/conventional-changelog": "12.0.2",
     "@types/eslint": "9.6.1",
     "@types/node": "22.19.17",
     "axios": "1.22.0",
-    "conventional-changelog-conventionalcommits": "9.3.1",
     "disposablestack": "1.1.8",
-    "release-it": "20.2.1",
+    "release-it": "21.3.0",
     "rimraf": "6.1.5",
     "tough-cookie": "6.1.1",
     "typescript": "6.0.3",
@@ -84,10 +83,5 @@
   },
   "publishConfig": {
     "access": "public"
-  },
-  "pnpm": {
-    "overrides": {
-      "conventional-changelog-conventionalcommits": "$conventional-changelog-conventionalcommits"
-    }
   }
 }
