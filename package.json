@@ -70,7 +70,7 @@
     "release-it": "21.3.0",
     "rimraf": "6.1.5",
     "tough-cookie": "6.1.1",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
