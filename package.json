@@ -68,7 +68,7 @@
     "axios": "1.22.0",
     "disposablestack": "1.1.8",
     "release-it": "21.3.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "tough-cookie": "6.1.1",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
