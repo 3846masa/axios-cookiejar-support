@@ -65,7 +65,7 @@
     "@release-it/conventional-changelog": "12.0.2",
     "@types/eslint": "9.6.1",
     "@types/node": "22.19.17",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "disposablestack": "1.1.8",
     "release-it": "21.3.0",
     "rimraf": "6.1.6",
