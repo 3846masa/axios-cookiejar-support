@@ -190,8 +190,8 @@ importers:
         version: 9.0.0(tough-cookie@6.1.1)(undici@7.30.2)
     devDependencies:
       '@3846masa/configs':
-        specifier: github:3846masa/configs#3f1e88a381f22d3effdd7e6630c445abe3553879
-        version: https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(jiti@2.7.0)
+        specifier: github:3846masa/configs#e36ffab4cb2023a9bf82b1fef52e5978c54256e6
+        version: https://codeload.github.com/3846masa/configs/tar.gz/e36ffab4cb2023a9bf82b1fef52e5978c54256e6(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(jiti@2.7.0)
       '@release-it/conventional-changelog':
         specifier: 12.0.2
         version: 12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.5)(release-it@21.3.0(@types/node@22.19.17))
@@ -225,9 +225,9 @@ importers:
 
 packages:
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879':
-    resolution: {gitHosted: true, integrity: sha512-G6Dfg3Ay63DtRkXLoCRaHFSKyfH18dM1VvJm+aryf3rQNyXADr5V2oRk7gtUP47vXuCG/34apGUReymPXJvEVQ==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879}
-    version: 1.0.980
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/e36ffab4cb2023a9bf82b1fef52e5978c54256e6':
+    resolution: {gitHosted: true, integrity: sha512-Cr2zyk9sM+QHQTbxfOxFgSl2MiGZVyjsrGz5ixSpcV+X5SZ9eBG8YKREn0rnFs2Vr8eM2EKCykh21bzNocEobA==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/e36ffab4cb2023a9bf82b1fef52e5978c54256e6}
+    version: 1.0.981
 
   '@better-typescript-lib/decorators@2.12.0':
     resolution: {integrity: sha512-/m9Q5Xk66ThUJidTsxmXJH0+49iCLl5PFmue0HkNSGrcPU96oaoKNY5sH1AslwA/OWVvBg3hE58ZwSGm6TQFuQ==}
@@ -1503,8 +1503,8 @@ packages:
       eslint-plugin-import-x:
         optional: true
 
-  eslint-plugin-import-x@4.20.4:
-    resolution: {integrity: sha512-yQKYwPDIe4S/F59sqE2x3nsQVEbOC3WcSH1rVnkgWs0M8cIRyBIbW9VgOwu2LtrXAvFZ7F3Cdk34gZYdkvN5DQ==}
+  eslint-plugin-import-x@4.20.5:
+    resolution: {integrity: sha512-XdXiy7Lxh+K5wy4rWIIrZ+sGWI/fdwxCmc2qg67MiHCd+J3lRWZX/UuZBCHHCN1+lvqInMmmhCYobmWl+4hqtw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -2803,7 +2803,7 @@ packages:
 
 snapshots:
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(jiti@2.7.0)':
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/e36ffab4cb2023a9bf82b1fef52e5978c54256e6(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(jiti@2.7.0)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.7.0))
       '@tsconfig/strictest': 2.0.9
@@ -2811,8 +2811,8 @@ snapshots:
       better-typescript-lib: 2.12.0(@typescript/typescript6@6.0.2)
       eslint: 10.17.0(jiti@2.7.0)
       eslint-config-prettier: 10.2.0(eslint@10.17.0(jiti@2.7.0))
-      eslint-import-resolver-typescript: 4.4.6(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))
+      eslint-import-resolver-typescript: 4.4.6(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-sort: 4.0.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       eslint-plugin-unicorn: 80.0.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))
       globals: 17.15.1
@@ -3999,7 +3999,7 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.13.0
 
-  eslint-import-resolver-typescript@4.4.6(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0)):
+  eslint-import-resolver-typescript@4.4.6(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0)):
     dependencies:
       debug: 4.4.3
       eslint: 10.17.0(jiti@2.7.0)
@@ -4010,12 +4010,12 @@ snapshots:
       tinyglobby: 0.2.17
       unrs-resolver: 1.13.0
     optionalDependencies:
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))
     transitivePeerDependencies:
       - '@typescript-eslint/utils'
       - supports-color
 
-  eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)):
+  eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)):
     dependencies:
       cjs-module-lexer: 2.3.0
       comment-parser: 1.4.11
